@@ -1,0 +1,17 @@
+<html>
+    <body>
+        <h2>Java Script Demo</h2>
+        <p id="demo"></p>
+
+        <script>
+            var fruits = ["apple", "strawberries", "watermelon",
+                "grapes", "blackberries", "rasberries"];
+                var text= "";
+                var i;
+                for (i=0; i < fruits.length; i++) {
+                    text += fruits[i] + "<br>"
+                }
+                document.getElementById("demo").innerHTML = text;
+        </script>
+    </body>
+</html>
